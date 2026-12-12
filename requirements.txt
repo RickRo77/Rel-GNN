@@ -1,0 +1,12 @@
+# Versions reported in the rel-f1 run log (Kaggle / local GPU); the notebooks install relbench and pyg-lib themselves.
+torch==2.8.0
+torch_geometric==2.8.1
+relbench[example]==3.1.0
+pytorch-frame==0.3.0
+pyg-lib            # wheel must match the torch/CUDA build, see the first notebook cell
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+psutil
